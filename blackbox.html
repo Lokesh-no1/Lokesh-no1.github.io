@@ -104,7 +104,6 @@
 
 <img src="media/IMG_0375.JPG" width="400" alt="a photograph of our model after was tested">
 <img src="media/IMG_0372.JPG" width="400" alt="">
-<img class="double-wide" src="media/2d_diagram.gif" alt="Animated diagram of what happens inside my black box">
 
 <video controls autoplay muted loop playsinline>
     <source src="media/animation.mp4" type="video/mp4">
@@ -156,4 +155,29 @@
      <td>110</td>
    </tr>
 </table>
-<h2>Reasoning<h2>
+
+<h2>Reasoning</h2>
+
+<h2>Photography</h2>
+
+In photography I learned about the rule of thirds. Basically, the rule of thirds divides the photo into nine equal boxes using two horizontal lines and two vertical lines, placing key subjects along those lines. Then I created the story board I used the rule of thirds.
+
+<h2>2D Design & Animation in Adobe Photoshop</h2>
+
+<img class="double-wide" src="media/2d_diagram.gif" alt="Animated diagram of what happens inside my black box">
+
+<h2>3D Design & Animation in Autodesk Maya </h2>
+
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
